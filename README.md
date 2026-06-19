@@ -17,6 +17,9 @@ A hands-free AI co-pilot designed for teachers in Haryana Government Schools. Th
 - ✅ Session management
 - ✅ Database persistence (optional)
 
+##Deployed
+https://ai-teaching-assistant-coral.vercel.app/
+
 ## Features
 
 - **🗣️ Multi-lingual Voice Commands**: Native browser speech recognition tuned for Indian languages (Hinglish).
@@ -64,6 +67,7 @@ A hands-free AI co-pilot designed for teachers in Haryana Government Schools. Th
    npm run dev
    ```
    Open [http://localhost:3000](http://localhost:3000) in Chrome
+   
 
 ## How to Use
 
